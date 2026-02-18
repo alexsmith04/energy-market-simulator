@@ -1,0 +1,12 @@
+Sort plants by marginal cost (ascending)
+Loop through them
+Fill demand until satisfied
+
+sort plants by cost
+remaining_demand = demand
+
+for plant in plants:
+    generation = min(plant.capacity, remaining_demand)
+    remaining_demand -= generation
+    if remaining_demand == 0:
+        break
